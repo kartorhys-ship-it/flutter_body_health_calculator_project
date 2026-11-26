@@ -56,7 +56,7 @@ class AboutUI extends StatelessWidget {
                     const SizedBox(height: 8),
                     const Text(
                       '© 2026 SAU. All rights reserved.\n'
-                      'Created by SAU Software Development Team',
+                      'Created by Chadil Bumrungpong , Student ID : 6819110013',
                       textAlign: TextAlign.center,
                       style: TextStyle(fontSize: 13),
                     ),

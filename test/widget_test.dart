@@ -13,7 +13,9 @@ Future<void> openApp(WidgetTester tester) async {
   await tester.pump(const Duration(milliseconds: 1201));
   await tester.pumpAndSettle();
   expect(
-    find.textContaining('Created by SAU Software Development Team'),
+    find.textContaining(
+      'Created by Chadil Bumrungpong , Student ID : 6819110013',
+    ),
     findsOneWidget,
   );
 }
